@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --app-bg: #f4f7fc;
+  --app-text: #172b4d;
+  --app-card: #ffffff;
+  --app-border: #e5eaf2;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --app-bg: #111827;
+  --app-text: #f1f5f9;
+  --app-card: #1f2937;
+  --app-border: #374151;
+}
+
+body {
+  background-color: var(--app-bg);
+  color: var(--app-text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.25s, color 0.25s;
+}
+/* ================= STUDENT PAGES DARK MODE ================= */
+
+/* Page backgrounds */
+:root[data-theme="dark"] .my-courses-page,
+:root[data-theme="dark"] .available-page,
+:root[data-theme="dark"] .training-page,
+:root[data-theme="dark"] .my-applications-page,
+:root[data-theme="dark"] .my-profile-content {
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+/* Cards and containers */
+:root[data-theme="dark"] .my-course-stat,
+:root[data-theme="dark"] .my-course-card,
+:root[data-theme="dark"] .my-courses-empty,
+:root[data-theme="dark"] .available-filters,
+:root[data-theme="dark"] .available-card,
+:root[data-theme="dark"] .available-empty,
+:root[data-theme="dark"] .program-count,
+:root[data-theme="dark"] .training-card,
+:root[data-theme="dark"] .training-modal,
+:root[data-theme="dark"] .apply-modal,
+:root[data-theme="dark"] .applications-count,
+:root[data-theme="dark"] .application-stat-card,
+:root[data-theme="dark"] .applications-table-card,
+:root[data-theme="dark"] .application-details-modal,
+:root[data-theme="dark"] .cv-left-column,
+:root[data-theme="dark"] .cv-center-column,
+:root[data-theme="dark"] .cv-progress-card,
+:root[data-theme="dark"] .cv-upload-card {
+  background: var(--app-card);
+  border-color: var(--app-border);
+}
+
+/* Headings */
+:root[data-theme="dark"] .my-courses-title h1,
+:root[data-theme="dark"] .my-course-stat strong,
+:root[data-theme="dark"] .my-courses-section-header h2,
+:root[data-theme="dark"] .my-course-content h3,
+:root[data-theme="dark"] .available-title h1,
+:root[data-theme="dark"] .available-card h3,
+:root[data-theme="dark"] .available-empty h3,
+:root[data-theme="dark"] .training-header h1,
+:root[data-theme="dark"] .training-card-content h3,
+:root[data-theme="dark"] .no-programs h3,
+:root[data-theme="dark"] .training-modal h2,
+:root[data-theme="dark"] .training-modal h3,
+:root[data-theme="dark"] .apply-modal h2,
+:root[data-theme="dark"] .applications-header h1,
+:root[data-theme="dark"] .application-stat-card h3,
+:root[data-theme="dark"] .applications-table-header h2,
+:root[data-theme="dark"] .applications-empty h3,
+:root[data-theme="dark"] .application-details-modal h2,
+:root[data-theme="dark"] .my-profile-heading h1,
+:root[data-theme="dark"] .cv-section-title h3,
+:root[data-theme="dark"] .cv-center-heading h2,
+:root[data-theme="dark"] .cv-progress-card h3,
+:root[data-theme="dark"] .cv-upload-card h3 {
+  color: #f1f5f9;
+}
+
+/* Paragraphs and secondary text */
+:root[data-theme="dark"] .my-courses-title p,
+:root[data-theme="dark"] .my-courses-section-header p,
+:root[data-theme="dark"] .my-course-info span,
+:root[data-theme="dark"] .available-title p,
+:root[data-theme="dark"] .available-info span,
+:root[data-theme="dark"] .training-header p,
+:root[data-theme="dark"] .training-description,
+:root[data-theme="dark"] .training-info span,
+:root[data-theme="dark"] .training-modal p,
+:root[data-theme="dark"] .apply-note,
+:root[data-theme="dark"] .applications-header p,
+:root[data-theme="dark"] .applications-table-header p,
+:root[data-theme="dark"] .applications-table-footer,
+:root[data-theme="dark"] .applications-table td,
+:root[data-theme="dark"] .cv-description,
+:root[data-theme="dark"] .cv-contact-item,
+:root[data-theme="dark"] .cv-timeline-item p,
+:root[data-theme="dark"] .cv-progress-circle span,
+:root[data-theme="dark"] .cv-upload-card p {
+  color: #aab7ca;
+}
+
+/* Inputs and filters */
+:root[data-theme="dark"] .available-search,
+:root[data-theme="dark"] .available-search input,
+:root[data-theme="dark"] .training-search,
+:root[data-theme="dark"] .training-search input,
+:root[data-theme="dark"] .training-filters select,
+:root[data-theme="dark"] .applications-search,
+:root[data-theme="dark"] .applications-search input,
+:root[data-theme="dark"] .applications-filters select,
+:root[data-theme="dark"] .cv-edit-fields input,
+:root[data-theme="dark"] .cv-section textarea,
+:root[data-theme="dark"] .cv-full-field textarea {
+  background: #111827;
+  color: #f1f5f9;
+  border-color: var(--app-border);
+}

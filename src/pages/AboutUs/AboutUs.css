@@ -1,0 +1,106 @@
+.about-page {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+.about-banner {
+  background: linear-gradient(120deg, #0052cc, #081d38);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 46px 28px;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.about-banner h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.about-banner p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+.about-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.about-box {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 24px;
+}
+
+.about-box h2,
+.about-box h3 {
+  color: #0a2540;
+  margin-bottom: 8px;
+}
+
+.about-box p {
+  font-size: 14px;
+  color: #475569;
+}
+/* ===== ABOUT US - FULL WIDTH ===== */
+
+.about-page {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 36px 28px;
+  box-sizing: border-box;
+}
+
+/* ===== ABOUT US - SOFT DARK MODE ===== */
+
+:root[data-theme="dark"] .about-page {
+  background: #202b3c;
+  color: #e5edf8;
+}
+
+/* Banner keeps its blue gradient */
+:root[data-theme="dark"] .about-banner {
+  background: linear-gradient(120deg, #0052cc, #081d38);
+}
+
+/* Information cards */
+:root[data-theme="dark"] .about-box {
+  background: #2b394d;
+  border-color: #40516a;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Card headings */
+:root[data-theme="dark"] .about-box h2,
+:root[data-theme="dark"] .about-box h3 {
+  color: #e5edf8;
+}
+
+/* Card descriptions */
+:root[data-theme="dark"] .about-box p {
+  color: #b0bdd0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .about-page {
+    padding: 22px 16px;
+  }
+
+  .about-banner {
+    padding: 35px 18px;
+  }
+
+  .about-banner h1 {
+    font-size: 28px;
+  }
+}

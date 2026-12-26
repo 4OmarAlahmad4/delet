@@ -1,0 +1,400 @@
+.my-courses-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 30px;
+  background: #f5f7fb;
+  color: #172b4d;
+}
+
+/* Header */
+
+.my-courses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.my-courses-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.my-courses-title-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  background: #e8efff;
+  color: #3563d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.my-courses-title h1 {
+  margin: 0 0 7px;
+  font-size: 27px;
+  color: #172b4d;
+}
+
+.my-courses-title p {
+  margin: 0;
+  color: #8490a5;
+  font-size: 14px;
+}
+
+.browse-courses-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #3563d9;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.browse-courses-button:hover {
+  background: #244db5;
+  transform: translateY(-2px);
+}
+
+/* Statistics */
+
+.my-courses-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.my-course-stat {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(25, 42, 70, 0.04);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.stat-icon.blue {
+  background: #e8efff;
+  color: #3563d9;
+}
+
+.stat-icon.green {
+  background: #e4f8ed;
+  color: #20a464;
+}
+
+.stat-icon.purple {
+  background: #f0eaff;
+  color: #8756d8;
+}
+
+.my-course-stat div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.my-course-stat strong {
+  font-size: 23px;
+  color: #172b4d;
+}
+
+.my-course-stat span {
+  font-size: 13px;
+  color: #8490a5;
+}
+
+/* Section */
+
+.my-courses-section {
+  margin-top: 10px;
+}
+
+.my-courses-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.my-courses-section-header h2 {
+  margin: 0 0 6px;
+  font-size: 21px;
+  color: #172b4d;
+}
+
+.my-courses-section-header p {
+  margin: 0;
+  font-size: 13px;
+  color: #8490a5;
+}
+
+.my-courses-count {
+  padding: 8px 13px;
+  border-radius: 20px;
+  background: #e8efff;
+  color: #3563d9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Courses Grid */
+
+.my-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.my-course-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(25, 42, 70, 0.05);
+  transition: 0.25s;
+}
+
+.my-course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(25, 42, 70, 0.1);
+}
+
+.my-course-image {
+  position: relative;
+  width: 100%;
+  height: 175px;
+  overflow: hidden;
+}
+
+.my-course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.my-course-status {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #fff3dc;
+  color: #b87913;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.my-course-status.completed {
+  background: #e1f7e9;
+  color: #16834b;
+}
+
+.my-course-content {
+  padding: 19px;
+}
+
+.my-course-category {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #3563d9;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.my-course-content h3 {
+  min-height: 45px;
+  margin: 0 0 15px;
+  color: #172b4d;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.my-course-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.my-course-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #8490a5;
+  font-size: 12px;
+}
+
+.my-course-info svg {
+  color: #3563d9;
+}
+
+/* Empty State */
+
+.my-courses-empty {
+  min-height: 340px;
+  padding: 45px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: white;
+  border: 1px dashed #d9dfeb;
+  border-radius: 15px;
+}
+.empty-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e8efff;
+  color: #3563d9;
+  margin-bottom: 18px;
+}
+
+.my-courses-empty h3 {
+  margin: 0 0 10px;
+  color: #172b4d;
+  font-size: 19px;
+}
+
+.my-courses-empty p {
+  max-width: 400px;
+  margin: 0 0 22px;
+  color: #8490a5;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.my-courses-empty a {
+  padding: 12px 20px;
+  border-radius: 9px;
+  background: #3563d9;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .my-courses-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .my-courses-page {
+    padding: 20px 15px;
+  }
+
+  .my-courses-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .my-courses-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .my-courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .my-courses-title h1 {
+    font-size: 22px;
+  }
+
+  .my-courses-section-header {
+    gap: 10px;
+  }
+}
+/* ================= MY COURSES - DARK MODE ================= */
+
+:root[data-theme="dark"] .my-courses-page {
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+/* Header */
+:root[data-theme="dark"] .my-courses-title h1,
+:root[data-theme="dark"] .my-courses-section-header h2,
+:root[data-theme="dark"] .my-course-stat strong,
+:root[data-theme="dark"] .my-course-content h3,
+:root[data-theme="dark"] .my-courses-empty h3 {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .my-courses-title p,
+:root[data-theme="dark"] .my-course-stat span,
+:root[data-theme="dark"] .my-courses-section-header p,
+:root[data-theme="dark"] .my-course-info span,
+:root[data-theme="dark"] .my-courses-empty p {
+  color: #aab7ca;
+}
+
+/* Statistics and cards */
+:root[data-theme="dark"] .my-course-stat,
+:root[data-theme="dark"] .my-course-card,
+:root[data-theme="dark"] .my-courses-empty {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Icons */
+:root[data-theme="dark"] .my-courses-title-icon,
+:root[data-theme="dark"] .my-courses-count,
+:root[data-theme="dark"] .empty-icon {
+  background: #273449;
+  color: #60a5fa;
+}
+
+:root[data-theme="dark"] .stat-icon.blue {
+  background: #1e3a5f;
+  color: #60a5fa;
+}
+
+:root[data-theme="dark"] .stat-icon.green {
+  background: #153d32;
+  color: #4ade80;
+}
+
+:root[data-theme="dark"] .stat-icon.purple {
+  background: #38265c;
+  color: #c4a1ff;
+}
+
+/* Course details */
+:root[data-theme="dark"] .my-course-info svg {
+  color: #60a5fa;
+}
+
+/* Empty state */
+:root[data-theme="dark"] .my-courses-empty {
+  border-color: #374151;
+}

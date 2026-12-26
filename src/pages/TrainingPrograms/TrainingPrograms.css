@@ -1,0 +1,610 @@
+.training-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 30px;
+  background: #f5f7fb;
+  color: #172b4d;
+}
+
+/* Header */
+.training-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.training-subtitle {
+  color: #438de5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.training-header h1 {
+  font-size: 28px;
+  color: #102a56;
+  margin: 7px 0;
+}
+
+.training-header p {
+  color: #7b879b;
+  font-size: 14px;
+  margin: 0;
+}
+
+.program-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: white;
+  padding: 12px 17px;
+  border-radius: 10px;
+  color: #438de5;
+  font-weight: 600;
+  font-size: 13px;
+  box-shadow: 0 3px 12px rgba(20, 50, 100, 0.05);
+}
+
+/* Filters */
+.training-filters {
+  display: grid;
+  grid-template-columns: 1fr 190px 190px;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.training-search {
+  height: 46px;
+  background: white;
+  border: 1px solid #e6ebf3;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  color: #8b99ad;
+}
+
+.training-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #253858;
+  font-size: 13px;
+}
+
+.training-filters select {
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #e6ebf3;
+  background: white;
+  border-radius: 9px;
+  color: #53627a;
+  outline: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Programs Grid */
+.training-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.training-card {
+  min-width: 0;
+  background: white;
+  border: 1px solid #e9eef6;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 15px rgba(22, 55, 100, 0.04);
+}
+
+.training-card:hover {
+  transform: translateY(-5px);
+  border-color: #78b7ff;
+  box-shadow: 0 10px 25px rgba(55, 130, 220, 0.12);
+}
+
+/* Image */
+.training-image {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+  margin: 10px;
+  border-radius: 9px;
+}
+
+.training-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.training-card:hover .training-image img {
+  transform: scale(1.05);
+}
+
+.training-category {
+  display: inline-block;
+  background: #eaf3ff;
+  color: #347bd0;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.training-image .training-category {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.price-label {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.price-label.free {
+  background: #dcfce7;
+  color: #16834a;
+}
+
+.price-label.paid {
+  background: #fff0d9;
+  color: #b97715;
+}
+
+/* Card Content */
+.training-card-content {
+  padding: 10px 16px 17px;
+}
+
+.training-level {
+  display: block;
+  color: #438de5;
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 9px;
+  text-transform: uppercase;
+}
+
+.training-card-content h3 {
+  color: #172b4d;
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 48px;
+  margin: 0 0 9px;
+}
+
+.training-description {
+  font-size: 12px;
+  color: #8490a3;
+  line-height: 1.7;
+  min-height: 62px;
+  margin-bottom: 15px;
+}
+
+.training-info {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-wrap: wrap;
+  padding: 13px 0;
+  border-top: 1px solid #edf0f5;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.training-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #738198;
+  font-size: 11px;
+}
+
+/* Buttons */
+.training-card-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.details-btn,
+.apply-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.details-btn {
+  flex: 1;
+  color: #347bd0;
+  background: #eef5ff;
+  border: 1px solid #dceaff;
+}
+
+.details-btn:hover {
+  background: #dceaff;
+}
+
+.apply-btn {
+  flex: 1;
+  color: white;
+  background: #438de5;
+  border: 1px solid #438de5;
+}
+.apply-btn:hover {
+  background: #286fc5;
+}
+
+/* Empty Search */
+.no-programs {
+  background: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  color: #8b99ad;
+}
+
+.no-programs h3 {
+  color: #263c5c;
+}
+
+/* Details Modal */
+.training-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 25, 50, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.training-modal {
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: white;
+  color: #263c5c;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.modal-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.training-modal h2 {
+  color: #172b4d;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.training-modal h3 {
+  color: #1e3a64;
+  font-size: 15px;
+  margin: 22px 0 10px;
+}
+
+.training-modal p {
+  color: #77859b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.modal-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+  background: #f5f8fd;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.modal-info-grid span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #526782;
+  font-size: 12px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills-list span {
+  background: #edf5ff;
+  color: #347bd0;
+  border-radius: 5px;
+  padding: 7px 11px;
+  font-size: 11px;
+}
+
+.modal-list-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-list-item svg {
+  color: #22a06b;
+  flex-shrink: 0;
+}
+
+.modal-apply {
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px;
+}
+
+/* Apply Modal */
+.apply-modal {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+}
+
+.apply-icon {
+  width: 60px;
+  height: 60px;
+  background: #eaf3ff;
+  color: #438de5;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+}
+
+.apply-modal h2 {
+  color: #172b4d;
+}
+
+.apply-modal h3 {
+  color: #438de5;
+  font-size: 16px;
+}
+
+.apply-note {
+  color: #8490a3;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.close-apply {
+  width: 100%;
+}
+
+.cancel-apply {
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .training-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .training-page {
+    padding: 18px 12px;
+  }
+
+  .training-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .training-header h1 {
+    font-size: 23px;
+  }
+
+  .training-filters {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .training-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-image {
+    height: 210px;
+  }
+
+  .training-modal {
+    padding: 18px;
+  }
+
+  .modal-image {
+    height: 170px;
+  }
+}
+/* ================= TRAINING PROGRAMS - DARK MODE ================= */
+
+:root[data-theme="dark"] .training-page {
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+/* Header */
+:root[data-theme="dark"] .training-header h1,
+:root[data-theme="dark"] .training-card-content h3,
+:root[data-theme="dark"] .no-programs h3,
+:root[data-theme="dark"] .training-modal h2,
+:root[data-theme="dark"] .training-modal h3,
+:root[data-theme="dark"] .apply-modal h2 {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .training-header p,
+:root[data-theme="dark"] .training-description,
+:root[data-theme="dark"] .training-info span,
+:root[data-theme="dark"] .no-programs,
+:root[data-theme="dark"] .training-modal p,
+:root[data-theme="dark"] .modal-info-grid span,
+:root[data-theme="dark"] .apply-note {
+  color: #aab7ca;
+}
+
+/* Program count and filters */
+:root[data-theme="dark"] .program-count,
+:root[data-theme="dark"] .training-search,
+:root[data-theme="dark"] .training-filters select {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .training-search input {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .training-search input::placeholder {
+  color: #94a3b8;
+}
+
+/* Cards */
+:root[data-theme="dark"] .training-card,
+:root[data-theme="dark"] .no-programs {
+  background: var(--app-card);
+  border-color: var(--app-border);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+:root[data-theme="dark"] .training-card:hover {
+  border-color: #438de5;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .training-info {
+  border-color: var(--app-border);
+}
+
+/* Category and buttons */
+:root[data-theme="dark"] .training-category,
+:root[data-theme="dark"] .details-btn {
+  background: #1e3a5f;
+  color: #93c5fd;
+  border-color: #294b75;
+}
+
+:root[data-theme="dark"] .details-btn:hover {
+  background: #294b75;
+}
+
+:root[data-theme="dark"] .training-level {
+  color: #60a5fa;
+}
+
+/* Details Modal */
+:root[data-theme="dark"] .training-modal,
+:root[data-theme="dark"] .apply-modal {
+  background: #1f2937;
+  border: 1px solid var(--app-border);
+}
+
+:root[data-theme="dark"] .modal-close {
+  background: #273449;
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .modal-info-grid {
+  background: #111827;
+}
+
+:root[data-theme="dark"] .skills-list span {
+  background: #1e3a5f;
+  color: #93c5fd;
+}
+
+:root[data-theme="dark"] .apply-icon {
+  background: #1e3a5f;
+  color: #60a5fa;
+}
+
+:root[data-theme="dark"] .apply-modal h3 {
+  color: #60a5fa;
+}
+.application-status {
+  display: inline-block;
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.application-status.pending {
+  background: #fff4db;
+  color: #b7791f;
+}
+
+.application-status.accepted {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.application-status.rejected {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.apply-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

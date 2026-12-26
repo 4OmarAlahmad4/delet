@@ -1,0 +1,11 @@
+.site-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #eef5f6;
+  color: #0a2540;
+}
+
+.site-main {
+  flex: 1;
+}
